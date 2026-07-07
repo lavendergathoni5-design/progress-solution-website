@@ -1,1 +1,5 @@
 # progress-solution-website
+##Progress Overview                                                                                                                             This is the official website for Progress Solutions Limited.
+##Project Goals                                                                                                                                 To create a modern, professional website that showcases the company's products and services and help customers request quotations.
+##Technologies                                                                                                                                     -HTML                                                                                                                                       -CSS                                                                                                                                        -JAVASCRIPT
+##Project Status                                                                                                                                Underdevelopment
